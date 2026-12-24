@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Subir launcher</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<main>
+  <h2>Subir el launcher</h2>
+  <p>Solo quien tenga acceso a tu cuenta de GitHub puede publicar archivos.</p>
+  <ol>
+    <li>Pulsa "Subir nueva versión" e inicia sesión.</li>
+    <li>En "Choose a tag" escribe la versión (ej: 1.0) y créala.</li>
+    <li>Arrastra tu launcher al cuadro de archivos y espera a que termine.</li>
+    <li>Pulsa "Publish release". La página se actualiza sola.</li>
+  </ol>
+  <div class="botones">
+    <a class="boton" id="subir">Subir nueva versión</a>
+    <a class="boton" id="ver">Ver mis versiones</a>
+    <a class="boton" href="index.html">Ver la página</a>
+  </div>
+</main>
+<script src="config.js"></script>
+<script>
+const base = `https://github.com/${CONFIG.repositorio}/releases`;
+document.getElementById('subir').href = base + '/new';
+document.getElementById('ver').href = base;
+</script>
+</body>
+</html>
