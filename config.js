@@ -4,7 +4,7 @@ const CONFIG = {
   repositorio: "J0KMB/J0KMB.github.io",
 
   nombre: "J Studios",
-  logo: "img/logo.png",
+  logo: "logo.png",
   titulo: "Descarga el launcher",
   boton: "Descargar para",
   version: "Versión",
